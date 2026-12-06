@@ -8,8 +8,6 @@
   <a href="https://news.luluh.top/"><img src="https://img.shields.io/badge/%E6%92%B8%E6%92%B8%E9%BB%84%E6%97%A5%E6%8A%A5-news.luluh.top-7a7064?style=flat-square" alt="撸撸黄日报" /></a>
 </p>
 
-<p align="center">你好,我是撸撸黄,一个热爱摆烂的火兰仔。这里是我记录学习与生活的地方。</p>
-
 ---
 
 ### 《求史》· 用历史数据检验每一个说法
