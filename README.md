@@ -25,9 +25,11 @@
 
 <table>
   <tr>
-    <td colspan="2">
+    <td width="50%" valign="top">
       <a href="https://news.luluh.top/"><img src="assets/covers/news.jpg" alt="撸撸黄日报" width="100%" /></a>
-      <br /><a href="https://news.luluh.top/"><b>撸撸黄日报</b></a>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="https://news.luluh.top/"><b>撸撸黄日报</b></a>
       <br /><sub>每天早上自动抓世界、财经、科技、加密四类新闻，用 AI 写成一页中文简报：一段综述讲主线，每条新闻配一句解读，顶部是主要指数和币价。</sub>
       <br /><sub><code>Python</code> <code>LLM</code> <code>systemd</code> <code>Cloudflare Tunnel</code></sub>
     </td>
