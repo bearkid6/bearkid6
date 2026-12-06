@@ -68,6 +68,7 @@
 
 | 仓库 | 说明 |
 | :--- | :--- |
+| [eviews-cn-guide](https://github.com/bearkid6/eviews-cn-guide) | EViews 7.2 中文实操手册：菜单和命令并列，附命令速查、中英对照表和示例数据，标明与新版本的差异 |
 | [export-volatility](https://github.com/bearkid6/export-volatility) | 工作论文《伙伴货币汇率波动对中国出口的影响有多大？》，附 PDF，CC BY 4.0 |
 | [hoi3-script-formatter](https://github.com/bearkid6/hoi3-script-formatter) | VS Code 扩展：保存时自动格式化《钢铁雄心 3》的脚本 |
 | [Shower of Flowers 修正版](https://github.com/bearkid6/bearkid6-Shower-of-Flowers-3nd-Edition-BREAKID6) | 《钢铁雄心 3》国军 mod：修好新四军事件反复弹窗，补全青年军、荣誉师事件 |
