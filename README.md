@@ -75,7 +75,7 @@
 
 ### 参与的开源项目
 
-| 项目 | 贡献 | 状态 |
-| :--- | :--- | :---: |
-| [CatEacc/vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook) | [#49](https://github.com/CatEacc/vps-xray-runbook/pull/49) 修复 `argo-rescue.sh` 固定隧道不填域名时以失败状态退出 | <img src="https://img.shields.io/github/pulls/detail/state/CatEacc/vps-xray-runbook/49?style=flat-square&label=" alt="PR #49" /> |
-| [CatEacc/vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook) | [#33](https://github.com/CatEacc/vps-singbox-runbook/pull/33) 同上 | <img src="https://img.shields.io/github/pulls/detail/state/CatEacc/vps-singbox-runbook/33?style=flat-square&label=" alt="PR #33" /> |
+| 项目 | ⭐ | 贡献 | 状态 |
+| :--- | :---: | :--- | :---: |
+| [CatEacc/vps-xray-runbook](https://github.com/CatEacc/vps-xray-runbook) | <img src="https://img.shields.io/github/stars/CatEacc/vps-xray-runbook?style=flat-square&label=" alt="vps-xray-runbook 星标数" /> | [#49](https://github.com/CatEacc/vps-xray-runbook/pull/49) 增强 Argo 固定隧道救援流程在可选参数缺省场景下的健壮性，规范脚本退出码语义，提升一键部署在自动化场景中的可靠性 | <img src="https://img.shields.io/github/pulls/detail/state/CatEacc/vps-xray-runbook/49?style=flat-square&label=" alt="PR #49" /> |
+| [CatEacc/vps-singbox-runbook](https://github.com/CatEacc/vps-singbox-runbook) | <img src="https://img.shields.io/github/stars/CatEacc/vps-singbox-runbook?style=flat-square&label=" alt="vps-singbox-runbook 星标数" /> | [#33](https://github.com/CatEacc/vps-singbox-runbook/pull/33) 将同一修复对齐至 sing-box 方案，保持 Xray 与 sing-box 两套 runbook 的行为一致性 | <img src="https://img.shields.io/github/pulls/detail/state/CatEacc/vps-singbox-runbook/33?style=flat-square&label=" alt="PR #33" /> |
