@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="stats/stats_card.svg" alt="撸撸黄的 GitHub 统计" width="580" />
+</p>
+
+<p align="center">
   <a href="https://luluh.top"><img src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99-luluh.top-a3560b?style=flat-square" alt="个人网站" /></a>
   <a href="https://qiushi.luluh.top/"><img src="https://img.shields.io/badge/%E3%80%8A%E6%B1%82%E5%8F%B2%E3%80%8B-qiushi.luluh.top-1f1b16?style=flat-square" alt="《求史》" /></a>
   <a href="https://news.luluh.top/"><img src="https://img.shields.io/badge/%E6%92%B8%E6%92%B8%E9%BB%84%E6%97%A5%E6%8A%A5-news.luluh.top-7a7064?style=flat-square" alt="撸撸黄日报" /></a>
