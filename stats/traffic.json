@@ -1,0 +1,301 @@
+{
+  "note": "GitHub Traffic API 每日快照。views/uniques 按 UTC 日期。累计访问是各日访问次数之和，独立访客不能跨天相加。",
+  "repos": {
+    "eviews-cn-guide": {
+      "stars": 0,
+      "forks": 0,
+      "window_views": 6,
+      "window_uniques": 6,
+      "referrers": [
+        {
+          "referrer": "Yahoo",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "days": {
+        "2026-12-02": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-03": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-04": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-05": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-06": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 58,
+          "clone_uniques": 30
+        },
+        "2026-12-07": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 18,
+          "clone_uniques": 12
+        },
+        "2026-12-08": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 31,
+          "clone_uniques": 20
+        },
+        "2026-12-09": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-10": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-11": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-12": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-13": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-14": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-15": {
+          "views": 2,
+          "uniques": 2,
+          "clones": 1,
+          "clone_uniques": 1
+        }
+      }
+    },
+    "tone-deaf-no-more": {
+      "stars": 0,
+      "forks": 0,
+      "window_views": 0,
+      "window_uniques": 0,
+      "referrers": [],
+      "days": {
+        "2026-12-02": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-03": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-04": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-05": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-06": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-07": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 48,
+          "clone_uniques": 30
+        },
+        "2026-12-08": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-09": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-10": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-11": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-12": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-13": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-14": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-15": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        }
+      }
+    },
+    "trade-docs-helper": {
+      "stars": 0,
+      "forks": 0,
+      "window_views": 2,
+      "window_uniques": 2,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "days": {
+        "2026-12-02": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-03": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-04": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-05": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-06": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-07": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-08": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-09": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-10": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 38,
+          "clone_uniques": 24
+        },
+        "2026-12-11": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 3,
+          "clone_uniques": 3
+        },
+        "2026-12-12": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 3,
+          "clone_uniques": 3
+        },
+        "2026-12-13": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
+        },
+        "2026-12-14": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-15": {
+          "views": 1,
+          "uniques": 1,
+          "clones": 1,
+          "clone_uniques": 1
+        }
+      }
+    }
+  }
+}

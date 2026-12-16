@@ -74,6 +74,22 @@
 | [Shower of Flowers 修正版](https://github.com/bearkid6/bearkid6-Shower-of-Flowers-3nd-Edition-BREAKID6) | 《钢铁雄心 3》国军 mod：修好新四军事件反复弹窗，补全青年军、荣誉师事件 |
 | [mouseBrightnessControl](https://github.com/bearkid6/mouseBrightnessControl) | 接外接显示器时，鼠标移到笔记本屏幕上才调亮，移开就调暗 |
 
+### 访问统计
+
+数据来自 GitHub 自己的仓库访问记录，不是第三方计数徽章。GitHub 只保留最近 14 天，所以每天把当天的数字存进 [`stats/traffic.json`](stats/traffic.json)，用来累计。日期按 UTC。
+
+<!-- traffic-stats:start -->
+更新于 2026-12-16 18:04（新加坡时间）。统计范围是 2026-12-02 至 2026-12-15。
+
+| 项目 | 近 14 天访问 | 近 14 天独立访客 | 已记录的访问次数 | 星星 | 访问来源（近 14 天） |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| [eviews-cn-guide](https://github.com/bearkid6/eviews-cn-guide) | 6 | 6 | 6 | 0 | Yahoo 2，GitHub 1 |
+| [tone-deaf-no-more](https://github.com/bearkid6/tone-deaf-no-more) | 0 | 0 | 0 | 0 | — |
+| [trade-docs-helper](https://github.com/bearkid6/trade-docs-helper) | 2 | 2 | 2 | 0 | GitHub 1 |
+<!-- traffic-stats:end -->
+
+这里统计的是 GitHub 仓库页面的访问，不包括在线演示网页。访问里可能包含仓库主人自己打开的次数。
+
 ### 参与的开源项目
 
 | 项目 | ⭐ | 贡献 | 状态 |
