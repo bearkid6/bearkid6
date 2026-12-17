@@ -102,15 +102,27 @@
           "uniques": 2,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-16": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
         }
       }
     },
     "tone-deaf-no-more": {
       "stars": 0,
       "forks": 0,
-      "window_views": 0,
-      "window_uniques": 0,
-      "referrers": [],
+      "window_views": 1,
+      "window_uniques": 1,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
       "days": {
         "2026-12-02": {
           "views": 0,
@@ -193,6 +205,12 @@
         "2026-12-15": {
           "views": 0,
           "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-16": {
+          "views": 1,
+          "uniques": 1,
           "clones": 1,
           "clone_uniques": 1
         }
@@ -292,6 +310,12 @@
         "2026-12-15": {
           "views": 1,
           "uniques": 1,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-16": {
+          "views": 0,
+          "uniques": 0,
           "clones": 1,
           "clone_uniques": 1
         }
