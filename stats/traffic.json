@@ -4,8 +4,8 @@
     "eviews-cn-guide": {
       "stars": 0,
       "forks": 0,
-      "window_views": 6,
-      "window_uniques": 6,
+      "window_views": 9,
+      "window_uniques": 9,
       "referrers": [
         {
           "referrer": "Yahoo",
@@ -108,6 +108,12 @@
           "uniques": 0,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-17": {
+          "views": 3,
+          "uniques": 3,
+          "clones": 0,
+          "clone_uniques": 0
         }
       }
     },
@@ -213,6 +219,12 @@
           "uniques": 1,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-17": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
         }
       }
     },
@@ -314,6 +326,12 @@
           "clone_uniques": 1
         },
         "2026-12-16": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
+        },
+        "2026-12-17": {
           "views": 0,
           "uniques": 0,
           "clones": 1,
