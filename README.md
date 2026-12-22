@@ -80,13 +80,13 @@
 数据来自 GitHub 自己的仓库访问记录，不是第三方计数徽章。GitHub 只保留最近 14 天，所以每天把当天的数字存进 [`stats/traffic.json`](stats/traffic.json)，用来累计。日期按 UTC。
 
 <!-- traffic-stats:start -->
-更新于 2026-12-22 07:50（新加坡时间）。统计范围是 2026-12-02 至 2026-12-20。
+更新于 2026-12-23 07:50（新加坡时间）。统计范围是 2026-12-02 至 2026-12-21。
 
 | 项目 | 近 14 天访问 | 近 14 天独立访客 | 已记录的访问次数 | 近 14 天克隆 | 近 14 天独立克隆 | 已记录的克隆次数 | 星星 | 访问来源（近 14 天） |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [eviews-cn-guide](https://github.com/bearkid6/eviews-cn-guide) | 18 | 18 | 19 | 65 | 47 | 123 | 0 | Yahoo 2，GitHub 1 |
-| [tone-deaf-no-more](https://github.com/bearkid6/tone-deaf-no-more) | 1 | 1 | 1 | 67 | 48 | 67 | 0 | GitHub 1 |
-| [trade-docs-helper](https://github.com/bearkid6/trade-docs-helper) | 2 | 2 | 2 | 56 | 42 | 56 | 0 | GitHub 1 |
+| [eviews-cn-guide](https://github.com/bearkid6/eviews-cn-guide) | 18 | 18 | 19 | 50 | 39 | 126 | 0 | Yahoo 2，GitHub 1 |
+| [tone-deaf-no-more](https://github.com/bearkid6/tone-deaf-no-more) | 1 | 1 | 1 | 22 | 21 | 70 | 0 | GitHub 1 |
+| [trade-docs-helper](https://github.com/bearkid6/trade-docs-helper) | 2 | 2 | 2 | 61 | 47 | 61 | 0 | GitHub 1 |
 <!-- traffic-stats:end -->
 
 这里统计的是 GitHub 仓库页面的访问，不包括在线演示网页。访问里可能包含仓库主人自己打开的次数。这三个仓库都没有发布可供下载的安装包，所以「克隆」是 GitHub 记录的仓库被完整下载的次数，里面包含自动程序的抓取，尤其是项目刚发布的那几天。

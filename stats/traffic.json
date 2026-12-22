@@ -132,6 +132,12 @@
           "uniques": 2,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-21": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 3,
+          "clone_uniques": 3
         }
       }
     },
@@ -261,6 +267,12 @@
           "uniques": 0,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-21": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 3,
+          "clone_uniques": 3
         }
       }
     },
@@ -390,6 +402,12 @@
           "uniques": 0,
           "clones": 1,
           "clone_uniques": 1
+        },
+        "2026-12-21": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 5,
+          "clone_uniques": 5
         }
       }
     }
