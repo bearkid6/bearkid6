@@ -4,8 +4,8 @@
     "eviews-cn-guide": {
       "stars": 0,
       "forks": 0,
-      "window_views": 30,
-      "window_uniques": 26,
+      "window_views": 27,
+      "window_uniques": 23,
       "referrers": [
         {
           "referrer": "github.com",
@@ -187,6 +187,12 @@
           "uniques": 1,
           "clones": 2,
           "clone_uniques": 2
+        },
+        "2026-12-31": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 2,
+          "clone_uniques": 2
         }
       }
     },
@@ -366,6 +372,12 @@
           "clone_uniques": 0
         },
         "2026-12-30": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 0,
+          "clone_uniques": 0
+        },
+        "2026-12-31": {
           "views": 0,
           "uniques": 0,
           "clones": 0,
@@ -559,6 +571,12 @@
           "uniques": 0,
           "clones": 3,
           "clone_uniques": 3
+        },
+        "2026-12-31": {
+          "views": 0,
+          "uniques": 0,
+          "clones": 1,
+          "clone_uniques": 1
         }
       }
     }
